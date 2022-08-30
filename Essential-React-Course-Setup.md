@@ -2,7 +2,7 @@ Welcome to Essential React. We are excited to have you on our course!
 
 To focus on React during the course, we ask you to install the required software before the course begins. Therefore, please ensure that you have the following set up:
 - [Node.js](https://nodejs.org/en/) (latest LTS version)
-- A code editor like [VS Code](https://code.visualstudio.com). If you prefer to use a different editor for web development, feel free to use that.
+- A code editor like [VS Code](https://code.visualstudio.com). If you prefer a different editor for web development, feel free to use that.
 
 If you don't have this software set up yet, here are instructions to get you ready for the course:
 
@@ -24,9 +24,10 @@ $ npm -v
 ## Troubleshooting
 
 Common problems are:
-- You already have some version of Node.js and NPM installed on your machine. Try to remove it and start from scratch. See below, in case you want to keep multiple Node.js versions on your system, see below.
+- You already have some version of Node.js and NPM installed on your machine. Try to remove it and start from scratch. See below in case you want to keep multiple Node.js versions on your system.
 - (Windows:) The command node -v is not found, even though you have installed it. Make sure that the path to your Node.js installation folder is set as an environment variable. If not, add it to the PATH variable.
 
+Node.js and VS Code are popular tools. If you are stuck setting them up, you will probably find a solution on Google when searching for the error message. In everything fails, please contact us on Teams.
 
 ## Advanced: Using multiple Node.js versions with NVM
 The advantage of using a Node Version Manager (NVM) is that multiple Node.js versions can be installed in parallel, without conflicts.
@@ -39,7 +40,3 @@ The advantage of using a Node Version Manager (NVM) is that multiple Node.js ver
    - macOS: [NVM (installation guide)](https://github.com/nvm-sh/nvm#installing-and-updating)
 3. Install Node.js: `nvm install lts`
 4. Verify that everything has been installed correctly (see above).
-
-## Further help
-
-Node.js and VS Code are popular tools. If you are stuck setting them up, you probably will find a solution on Google when searching for the error message. In everything fails, please contact us on Teams.
