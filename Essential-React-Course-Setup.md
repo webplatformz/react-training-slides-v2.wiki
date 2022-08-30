@@ -39,3 +39,7 @@ The advantage of using a Node Version Manager (NVM) is that multiple Node.js ver
    - macOS: [NVM (installation guide)](https://github.com/nvm-sh/nvm#installing-and-updating)
 3. Install Node.js: `nvm install lts`
 4. Verify that everything has been installed correctly (see above).
+
+## Further help
+
+Node.js and VS Code are popular tools. If you are stuck setting them up, you probably will find a solution on Google when searching for the error message. In everything fails, please contact us on Teams.
