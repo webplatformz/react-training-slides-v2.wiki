@@ -25,7 +25,7 @@ $ npm -v
 
 Common problems are:
 - You already have some version of Node.js installed on your machine. Try to remove it and start from scratch. See below in case you want to keep multiple Node.js versions on your system.
-- (Windows:) The command `node -v` is not found, even though you have installed it. Make sure that the path to your Node.js installation folder is set as an environment variable. If not, add it to the `PATH` variable.
+- (Windows) The command `node -v` is not found, even though you have installed it. Make sure that the path to your Node.js installation folder is set as an environment variable. If not, add it to the `PATH` variable.
 
 Node.js and VS Code are popular tools. If you are stuck setting them up, you will probably find a solution on Google when searching for the error message. If everything fails, please contact us on Teams.
 
