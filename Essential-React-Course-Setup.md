@@ -4,7 +4,7 @@ To focus on React during the course, we ask you to install the required software
 - [Node.js](https://nodejs.org/en/) (latest LTS version)
 - A code editor like [VS Code](https://code.visualstudio.com). If you prefer to use a different editor for web development, feel free to use that.
 
-If you don't have these set up yet, here are instructions to get you ready for the course:
+If you don't have this software set up yet, here are instructions to get you ready for the course:
 
 1. Download and install [Node.js](https://nodejs.org/en/) (latest LTS version).
 2. Open a terminal (macOS) / PowerShell (Windows)
