@@ -6,7 +6,7 @@ To focus on React during the course, we ask you to install the required software
 
 If you don't have these set up yet, here are instructions to get you ready for the course:
 
-1. Download and install [Node.js](https://nodejs.org/en/) (latest LTS version)
+1. Download and install [Node.js](https://nodejs.org/en/) (latest LTS version).
 2. Open a terminal (macOS) / PowerShell (Windows)
 3. Verify that the following commands produce similar output:
 
@@ -19,3 +19,23 @@ $ npm -v
 
 4. Download and install [VS Code](https://code.visualstudio.com)
 5. Launch VS Code and verify that you can open and edit files with it.
+
+
+## Troubleshooting
+
+Common problems are:
+- You already have some version of Node.js and NPM installed on your machine. Try to remove it and start from scratch. If you want to keep multiple Node.js versions on your system, see below.
+- (Windows:) The command node -v is not found. Even though you have installed it. Make sure that the path to your Node.js installation folder is set as an environment variable. If not, add it to the PATH variable.
+
+
+## Advanced: Using multiple Node.js versions with NVM
+The advantage of using a Node Version Manager (NVM) is that multiple Node.js versions can be installed in parallel, without conflicts.
+
+*Note:* You don't have to install Node.js using NVM. Using the above setup guide is fine.
+
+1. Remove all current installations of Node.js and NPM.
+2. Install a Node Version Manager
+   - Windows: [NVM-Windows (installation guide)](https://github.com/coreybutler/nvm-windows)
+   - MacOS: [NVM (installation guide)](https://github.com/nvm-sh/nvm#installing-and-updating)
+3. Install Node.js: `nvm install lts`
+4. Verify that everything has been installed correctly (see above).
