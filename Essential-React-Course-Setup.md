@@ -24,17 +24,17 @@ $ npm -v
 ## Troubleshooting
 
 Common problems are:
-- You already have some version of Node.js and NPM installed on your machine. Try to remove it and start from scratch. See below in case you want to keep multiple Node.js versions on your system.
-- (Windows:) The command node -v is not found, even though you have installed it. Make sure that the path to your Node.js installation folder is set as an environment variable. If not, add it to the PATH variable.
+- You already have some version of Node.js installed on your machine. Try to remove it and start from scratch. See below in case you want to keep multiple Node.js versions on your system.
+- (Windows:) The command `node -v` is not found, even though you have installed it. Make sure that the path to your Node.js installation folder is set as an environment variable. If not, add it to the `PATH` variable.
 
-Node.js and VS Code are popular tools. If you are stuck setting them up, you will probably find a solution on Google when searching for the error message. In everything fails, please contact us on Teams.
+Node.js and VS Code are popular tools. If you are stuck setting them up, you will probably find a solution on Google when searching for the error message. If everything fails, please contact us on Teams.
 
 ## Advanced: Using multiple Node.js versions with NVM
 The advantage of using a Node Version Manager (NVM) is that multiple Node.js versions can be installed in parallel, without conflicts.
 
 *Note:* You don't have to install Node.js using NVM. Using the above setup guide is fine.
 
-1. Remove all current installations of Node.js and NPM.
+1. Remove all current installations of Node.js.
 2. Install a Node Version Manager
    - Windows: [NVM-Windows (installation guide)](https://github.com/coreybutler/nvm-windows)
    - macOS: [NVM (installation guide)](https://github.com/nvm-sh/nvm#installing-and-updating)
