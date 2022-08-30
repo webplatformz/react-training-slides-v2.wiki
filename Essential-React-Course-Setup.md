@@ -2,7 +2,7 @@ Welcome to Essential React. We are excited to have you on our course!
 
 To focus on React during the course, we ask you to install the required software before the course begins. Therefore, please ensure that you have the following set up:
 - [Node.js](https://nodejs.org/en/) (latest LTS version)
-- A code editor, e.g. [VS Code](https://code.visualstudio.com). If you prefer to use a different editor for web development, feel free to use that.
+- A code editor like [VS Code](https://code.visualstudio.com). If you prefer to use a different editor for web development, feel free to use that.
 
 If you don't have these set up yet, here are instructions to get you ready for the course:
 
