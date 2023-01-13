@@ -12,7 +12,7 @@ If you don't have this software set up yet, here are instructions to get you rea
 
 ```
 $ node -v
-v16.x
+v18.x
 $ npm -v
 8.x
 ```
@@ -39,4 +39,5 @@ The advantage of using a Node Version Manager (NVM) is that multiple Node.js ver
    - Windows: [NVM-Windows (installation guide)](https://github.com/coreybutler/nvm-windows)
    - macOS: [NVM (installation guide)](https://github.com/nvm-sh/nvm#installing-and-updating)
 3. Install Node.js: `nvm install lts`
-4. Verify that everything has been installed correctly (see above).
+4. Select lts as current active version: `nvm use lts`
+5. Verify that everything has been installed correctly (see above).
