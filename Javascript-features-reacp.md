@@ -39,3 +39,28 @@ function person({ name, age }: Person) {
 
 person(joe);
 ```
+
+## Spread syntax
+Spreading the not selected fields of the object during destructuring in a new js object:
+```ts
+const joe = { name: 'Joe', age: 20, home: 'Schlieren', size: 170 }
+const { name, ...rest } = joe
+// name = 'Joe'
+// rest = { age: 20, home: 'Schlieren', size: 170 }
+const jack = { name: 'Jack', ...rest }
+// jack = { name: 'Jack', age: 20, home: 'Schlieren', size: 170 }
+```
+
+
+## Spread syntax with arrays
+```ts
+const fruits = ["banana", "apple", "pear"];
+  
+const [firstFruit, ...localFruits] = fruits;
+
+console.log(firstFruit); // "banana"
+console.log(localFruits); // ["apple","pear"]
+
+const moreLocalFruits = [...localFruits, "apricot"]
+console.log(localFruits); // ["apple","pear","apricot"]
+```
