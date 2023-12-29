@@ -13,7 +13,7 @@ console.log(name, age); // "Joe", 20
 
 ## Array Destructuring
 Similarly, arrays can be destructed:
-```
+```js
 const fruits = ["banana", "apple", "orange"];
   
 const [firstFruit, secondFruit] = fruits;
