@@ -62,5 +62,5 @@ console.log(firstFruit); // "banana"
 console.log(localFruits); // ["apple","pear"]
 
 const moreLocalFruits = [...localFruits, "apricot"]
-console.log(localFruits); // ["apple","pear","apricot"]
+console.log(moreLocalFruits); // ["apple","pear","apricot"]
 ```
