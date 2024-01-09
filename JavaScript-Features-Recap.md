@@ -1,5 +1,5 @@
-# Why recap of those javascript features?
-There exist a some features in javascript, which we will use a lot when writing & reading React code, and it is possible, that these features are fully known to you. So here is a quick recap so we're sure that everyone can understand the code discussed in this course.
+# Why recap of these JavaScript features?
+There exist some features in JavaScript, which we will use a lot when writing and reading React code, and it is possible that these features are fully known to you. So here is a quick recap so we're sure that everyone can understand the code discussed in this course.
 
 ## Object Destructuring
 Destructure a javascript object into objects/primitives representing the fields of the object
