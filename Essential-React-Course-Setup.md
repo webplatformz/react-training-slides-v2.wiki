@@ -12,7 +12,7 @@ If you don't have this software set up yet, here are instructions to get you rea
 
 ```
 $ node -v
-v20.x
+v22.x
 $ npm -v
 8.x
 ```
