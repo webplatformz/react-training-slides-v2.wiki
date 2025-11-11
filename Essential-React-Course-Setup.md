@@ -12,9 +12,9 @@ If you don't have this software set up yet, here are instructions to get you rea
 
 ```
 $ node -v
-v22.x
+v24.x
 $ npm -v
-8.x
+11.x
 ```
 
 4. Download and install [VS Code](https://code.visualstudio.com).
